@@ -1,16 +1,63 @@
-# React + Vite
+# DuoWatch
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time video synchronization web app that allows two people to watch movies together online. Users can create or join rooms, sync video playback (play/pause/seek), and chat while watching.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Real-time video synchronization between two users
+- Chat functionality
+- Room-based sessions
+- Host controls for video playback
+- Partner status indicators
+- Automatic sync when users join
 
-## React Compiler
+## How to Start
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- Node.js (v16 or higher)
+- npm
 
-## Expanding the ESLint configuration
+### Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd duowatch
+   ```
+
+2. **Install frontend dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Install server dependencies**
+   ```bash
+   cd server
+   npm install
+   ```
+
+4. **Start the server**
+   ```bash
+   npm start
+   ```
+   Server will run on http://localhost:3001
+
+5. **Start the frontend** (in a new terminal)
+   ```bash
+   cd ..
+   npm run dev
+   ```
+   Frontend will run on http://localhost:5173
+
+6. **Open the app**
+   - Go to http://localhost:5173
+   - Create or join a room
+   - Share the room with someone to watch together!
+
+## Usage
+
+1. Enter a room name and click "Create Room" or enter an existing room ID
+2. Share the room ID with your partner
+3. Paste a video URL (YouTube, MP4, etc.)
+4. Both users can control playback - it syncs automatically
+5. Use the chat to communicate while watching
